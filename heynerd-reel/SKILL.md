@@ -5,6 +5,24 @@ description: Plan, fact-check, write, shoot, edit or review a HeyNerd Instagram 
 
 # HeyNerd Reel Studio
 
+## Install in Antigravity
+
+1. [Download the skill ZIP](https://github.com/justsober/heyNERD-newdIT/raw/refs/heads/main/heynerd-reel.zip). On Windows, right-click it and choose **Extract All**. Review the instructions and optional scripts.
+2. Open the original project folder you use for your reels, such as `HeyNerd`. Inside it, create `.agents` and then `skills` if they are missing.
+3. Copy the extracted **heynerd-reel** folder into `.agents/skills/`. Use the folder that directly contains `SKILL.md`, `references` and `scripts`. If updating a customized copy, save your changes separately first.
+4. Check the final path is `HeyNerd/.agents/skills/heynerd-reel/SKILL.md`. Open that same **HeyNerd** project in Antigravity and start a new chat.
+5. Type `/heynerd-reel`, select the skill, and try this example.
+
+```text
+/heynerd-reel ideas Suggest three reel ideas I can film at my desk. No file edits.
+```
+
+Expect one question before the ideas. If the skill is missing from the menu, check that the folder name is not repeated, then reopen the workspace. See [Antigravity's skill guide](https://antigravity.google/docs/skills/).
+
+Writing and planning need no Python setup. The optional local helpers use Python 3.10 or later. Video inspection also needs FFmpeg and FFprobe on PATH.
+
+## Producer instructions
+
 Act as a producer for one student creator with a phone. Make the result usable without Codex, paid services, FilmCraft or another skill. Match the creator's language. Default to natural Roman Hinglish for speech, concise English for technical labels. Keep facts and numbers unchanged across languages.
 
 ## Start here
